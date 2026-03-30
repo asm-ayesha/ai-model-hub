@@ -1,11 +1,10 @@
 import React from 'react';
-
-const Navbar = () => {
+const NavBar = () => {
     return (
-        <div>
+        <div className="navbar">
             <div className="navbar-start">
                 <div className="flex items-center gap-1 font-bold text-xl">
-                    <img className="w-10" src="../../../public/logo.png" /> Ai Hub
+                    <img className="w-10" src="/logo.png" /> Ai Hub
                 </div>
             </div>
             <div className="navbar-center hidden md:flex">
@@ -31,4 +30,4 @@ const Navbar = () => {
     );
 };
 
-export default Navbar;
+export default NavBar;

@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "title": "ChatGPT",
+    "description": "Versatile AI assistant for writing, coding,\nresearch and creative tasks.",
+    "price": 20,
+    "image": "https://static.vecteezy.com/system/resources/previews/021/608/795/non_2x/chatgpt-logo-chat-gpt-icon-on-green-background-free-vector.jpg",
+    "status": "popular"
+  },
+  {
+    "id": 2,
+    "title": "Claude",
+    "description": "Powerful AI for long-form writing,\ncomplex reasoning and safe analysis.",
+    "price": 20,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Claude_AI_symbol.svg/1280px-Claude_AI_symbol.svg.png",
+    "status": "popular"
+  },
+  {
+    "id": 3,
+    "title": "Gemini",
+    "description": "Google's multimodal AI with deep\nintegration into Workspace and search.",
+    "price": 20,
+    "image": "https://static.vecteezy.com/system/resources/thumbnails/066/382/087/small/gemini-artificial-intelligence-colorful-logo-deep-learning-isolated-illustration-free-vector.jpg",
+    "status": "popular"
+  },
+  {
+    "id": 4,
+    "title": "Grok",
+    "description": "Helpful and maximally truthful AI\nbuilt by xAI with real-time knowledge.",
+    "price": 0,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOv3K6RevHQCscoWPa2BvxKTq-9ygcQ4mhRA&s",
+    "status": "favourite"
+  },
+  {
+    "id": 5,
+    "title": "Perplexity",
+    "description": "AI-powered search engine with\naccurate answers and citations.",
+    "price": 20,
+    "image": "https://img.icons8.com/fluent/1200/perplexity-ai.jpg",
+    "status": "popular"
+  },
+  {
+    "id": 6,
+    "title": "Midjourney",
+    "description": "Leading AI for generating stunning\nartistic and photorealistic images.",
+    "price": 10,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBeFGnBgRonEPRISYyhsIVEt_FHC6eqy8nUw&s",
+    "status": "mostwanted"
+  },
+  {
+    "id": 7,
+    "title": "Notion AI",
+    "description": "AI assistant inside Notion for\nsummarizing, writing and organizing notes.",
+    "price": 10,
+    "image": "https://cdn.shopaccino.com/igmguru/products/notion-ai-training-1726221232683836_l.jpg?v=547",
+    "status": "favourite"
+  },
+  {
+    "id": 8,
+    "title": "ElevenLabs",
+    "description": "Ultra-realistic AI voice generation\nand text-to-speech tool.",
+    "price": 5,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1DN9iXZQW_moadvhVIxjKxgJeGY3HVUGS1A&s",
+    "status": "mostwanted"
+  }
+]
